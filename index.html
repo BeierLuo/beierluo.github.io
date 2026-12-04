@@ -216,7 +216,7 @@
           <div class="title">DiCal: Disagreement-Informed Confidence Calibration for Post-Trained LLMs</div>
           <div class="authors"><span class="me">Beier Luo</span>, Cheng Wang, Hongxin Wei, Sharon Li, Sean Du</div>
           <div class="venue">Transactions on Machine Learning Research (TMLR), 2026</div>
-          <p class="tldr">Without any labels, DiCal splits prompts by whether the post-trained LLM agrees with its pre-trained counterpart and fits one temperature per regime: matching the pre-trained model's confidence where they agree, and estimating answer correctness where they disagree.</p>
+          <p class="tldr">Label-free calibration that uses the pre-trained LLM as a reference breaks when the post-trained model disagrees with it; we give these samples their own temperature, fitted to a correctness estimate from which answer gains more support after the layer where the two models diverge.</p>
         </div>
       </article>
       <article class="pub-card">
