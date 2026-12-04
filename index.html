@@ -208,6 +208,18 @@
     <h2>selected publications</h2>
     <div class="pub-cards">
       <article class="pub-card">
+        <div class="pub-fig">
+          <img src="assets/pubs/dical.png" loading="lazy"
+               alt="DiCal overview: unlabeled prompts are split into agreement and disagreement samples between the pre-trained and post-trained LLM, and each regime gets its own temperature">
+        </div>
+        <div>
+          <div class="title">DiCal: Disagreement-Informed Confidence Calibration for Post-Trained LLMs</div>
+          <div class="authors"><span class="me">Beier Luo</span>, Cheng Wang, Hongxin Wei, Sharon Li, Sean Du</div>
+          <div class="venue">Transactions on Machine Learning Research (TMLR), 2026</div>
+          <p class="tldr">Without any labels, DiCal splits prompts by whether the post-trained LLM agrees with its pre-trained counterpart and fits one temperature per regime: matching the pre-trained model's confidence where they agree, and estimating answer correctness where they disagree.</p>
+        </div>
+      </article>
+      <article class="pub-card">
         <a class="pub-fig" href="https://openreview.net/forum?id=I4PJYZvfW5">
           <img src="assets/pubs/daca.png" loading="lazy"
                alt="Reliability diagrams of Llama-3-8B: the pre-trained model is well calibrated (ECE 3.52%), the instruct model is over-confident (ECE 19.00%)">
@@ -231,10 +243,6 @@
     <h2>working papers</h2>
     <p class="note">† denotes equal contribution</p>
     <ol class="pubs">
-      <li>
-        <div class="title">DiCal: Disagreement-Informed Confidence Calibration for Post-Trained LLMs</div>
-        <div class="authors"><span class="me">Beier Luo</span>, Cheng Wang, Hongxin Wei, Sharon Li, Sean Du</div>
-      </li>
       <li>
         <div class="title">On the Pitfalls of Verbalized Confidence Priors for Calibrating Large Reasoning Models</div>
         <div class="authors">Shuoyuan Wang, <span class="me">Beier Luo</span>, Hao Zeng, Chengyao Yu, Songxin Zhang, Zejian Xie, Bingyi Jing, Hongxin Wei</div>
